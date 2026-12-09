@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Instructor Dashboard</h1><section class="card"><h2>My courses</h2>{% for c in courses %}<p><a class="btn" href="{{ url_for('course',course_id=c.id) }}">{{ c.code }} · {{ c.title }}</a></p>{% else %}<p>No courses assigned.</p>{% endfor %}<a href="{{ url_for('reports') }}">View reports</a></section>{% endblock %}

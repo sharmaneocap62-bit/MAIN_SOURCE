@@ -1,0 +1,12 @@
+services:
+  gradetracker:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      SECRET_KEY: ${SECRET_KEY:-replace-this-before-deployment}
+      DATABASE_PATH: /app/instance/gradetracker.db
+    volumes:
+      - gradetracker_data:/app/instance
+volumes:
+  gradetracker_data:

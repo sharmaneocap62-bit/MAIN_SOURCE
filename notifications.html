@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Notifications</h1><section class="card">{% for n in items %}<p><span class="badge">{{ 'Read' if n.is_read else 'New' }}</span> {{ n.message }} <small>· {{ n.created_at }}</small></p>{% else %}<p>No notifications yet.</p>{% endfor %}</section>{% endblock %}

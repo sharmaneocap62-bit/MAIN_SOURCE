@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Administrator Dashboard</h1><div class="grid">{% for c in counts %}<div class="stat"><span>{{ c.role|title }} accounts</span><b>{{ c.n }}</b></div>{% endfor %}</div><section class="card"><p>Use the reports and audit log links in the navigation to review system activity.</p></section>{% endblock %}
